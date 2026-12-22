@@ -1,12 +1,12 @@
 # Decisão que Sobrevive: registre a decisão com o porquê, antes que alguém a desfaça
 
-[![Decisão que Sobrevive](guia/assets/banner.jpg)](https://inematds.github.io/decisao-que-sobrevive/guia/)
+[![Decisão que Sobrevive](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/decisao-que-sobrevive/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/**
 
 ## O que é
 
@@ -17,7 +17,7 @@ Pare de achar que escrever código é a parte difícil. A IA escreve código cad
 ## Começar pedindo à sua IA
 
 ```
-Baixe https://github.com/inematds/decisao-que-sobrevive, rode os testes e a conferência de exemplo e mostre o resultado. Antes de instalar qualquer coisa, me diga o que vai instalar e espere o meu sim. Depois me ajude a registrar a minha primeira decisão real de arquitetura, com contexto, decisão, alternativas e consequências.
+Baixe https://github.com/linnoff88-dev/arckhe-decisao-que-sobrevive, rode os testes e a conferência de exemplo e mostre o resultado. Antes de instalar qualquer coisa, me diga o que vai instalar e espere o meu sim. Depois me ajude a registrar a minha primeira decisão real de arquitetura, com contexto, decisão, alternativas e consequências.
 ```
 
 ## As regras
@@ -34,7 +34,7 @@ Baixe https://github.com/inematds/decisao-que-sobrevive, rode os testes e a conf
 
 ## O processo, do início ao fim
 
-1. ⚙️ Baixar: `git clone https://github.com/inematds/decisao-que-sobrevive && cd decisao-que-sobrevive`
+1. ⚙️ Baixar: `git clone https://github.com/linnoff88-dev/arckhe-decisao-que-sobrevive && cd decisao-que-sobrevive`
 2. ⚙️ Provar que funciona: `python3 -m unittest discover -s tests` (17 testes)
 3. ⚙️ Rodar o exemplo: `python3 adr.py conferir exemplo/decisoes --config config.json --hoje 2027-06-01` (6 problemas em 6 registros; o `--hoje` fixa a data para o resultado não mudar)
 4. 🧠 Registrar a sua primeira decisão: `python3 adr.py novo "Título da decisão" --pasta decisoes --responsavel "Seu nome"` e preencher o arquivo criado

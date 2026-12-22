@@ -1,12 +1,12 @@
 # Decisión que Sobrevive: registra la decisión y su porqué antes de que alguien la revierta
 
-[![Decisión que Sobrevive](guia/assets/banner-es.jpg)](https://inematds.github.io/decisao-que-sobrevive/guia/es/)
+[![Decisión que Sobrevive](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + instrucciones paso a paso): **https://inematds.github.io/decisao-que-sobrevive/guia/es/**
+Guía completa (página de presentación + instrucciones paso a paso): **https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/es/**
 
 ## Qué es
 
@@ -17,7 +17,7 @@ Deja de pensar que escribir código es lo difícil. Escribir código con IA cues
 ## Empieza por pedírselo a tu IA
 
 ```
-Descarga https://github.com/inematds/decisao-que-sobrevive, ejecuta las pruebas y la comprobación de ejemplo, y muéstrame el resultado. Antes de instalar nada, dime qué vas a instalar y espera mi aprobación. Después, ayúdame a registrar mi primera decisión real de arquitectura, con su contexto, la decisión, las alternativas y las consecuencias.
+Descarga https://github.com/linnoff88-dev/arckhe-decisao-que-sobrevive, ejecuta las pruebas y la comprobación de ejemplo, y muéstrame el resultado. Antes de instalar nada, dime qué vas a instalar y espera mi aprobación. Después, ayúdame a registrar mi primera decisión real de arquitectura, con su contexto, la decisión, las alternativas y las consecuencias.
 ```
 
 ## Las reglas
@@ -34,7 +34,7 @@ Descarga https://github.com/inematds/decisao-que-sobrevive, ejecuta las pruebas 
 
 ## El proceso, de principio a fin
 
-1. ⚙️ Descargar: `git clone https://github.com/inematds/decisao-que-sobrevive && cd decisao-que-sobrevive`
+1. ⚙️ Descargar: `git clone https://github.com/linnoff88-dev/arckhe-decisao-que-sobrevive && cd decisao-que-sobrevive`
 2. ⚙️ Comprobar que funciona: `python3 -m unittest discover -s tests` (17 pruebas)
 3. ⚙️ Ejecutar el ejemplo: `python3 adr.py conferir exemplo/decisoes --config config.json --hoje 2027-06-01` (6 problemas en 6 registros; `--hoje` fija la fecha para que el resultado no cambie)
 4. 🧠 Registrar tu primera decisión: `python3 adr.py novo "Título da decisão" --pasta decisoes --responsavel "Seu nome"` y completar el archivo creado

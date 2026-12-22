@@ -1,12 +1,12 @@
 # Decisions That Survive: record the decision and why you made it before someone reverses it
 
-[![Decisions That Survive](guia/assets/banner-en.jpg)](https://inematds.github.io/decisao-que-sobrevive/guia/en/)
+[![Decisions That Survive](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 User guide
 
-Full guide (landing page + walkthrough): **https://inematds.github.io/decisao-que-sobrevive/guia/en/**
+Full guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/en/**
 
 ## What it is
 
@@ -17,7 +17,7 @@ Stop assuming that writing code is the hard part. AI is making code cheaper to w
 ## Start by asking your AI
 
 ```
-Download https://github.com/inematds/decisao-que-sobrevive, run the tests and the example check, and show me the results. Before installing anything, tell me what you plan to install and wait for my approval. Then help me record my first real architecture decision, including the context, decision, alternatives, and consequences.
+Download https://github.com/linnoff88-dev/arckhe-decisao-que-sobrevive, run the tests and the example check, and show me the results. Before installing anything, tell me what you plan to install and wait for my approval. Then help me record my first real architecture decision, including the context, decision, alternatives, and consequences.
 ```
 
 ## The rules
@@ -34,7 +34,7 @@ Download https://github.com/inematds/decisao-que-sobrevive, run the tests and th
 
 ## The process from start to finish
 
-1. ⚙️ Download the kit: `git clone https://github.com/inematds/decisao-que-sobrevive && cd decisao-que-sobrevive`
+1. ⚙️ Download the kit: `git clone https://github.com/linnoff88-dev/arckhe-decisao-que-sobrevive && cd decisao-que-sobrevive`
 2. ⚙️ Verify that it works: `python3 -m unittest discover -s tests` (17 tests)
 3. ⚙️ Run the example: `python3 adr.py conferir exemplo/decisoes --config config.json --hoje 2027-06-01` (6 issues across 6 records. The `--hoje` option fixes the date so the result stays the same.)
 4. 🧠 Record your first decision: `python3 adr.py novo "Título da decisão" --pasta decisoes --responsavel "Seu nome"` and fill in the generated file

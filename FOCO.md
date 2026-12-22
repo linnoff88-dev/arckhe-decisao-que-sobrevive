@@ -8,7 +8,7 @@ por_que_importa: sem registro, ninguém lembra por que o sistema é assim, e o t
 Manchete: PARE DE ACHAR QUE ESCREVER CÓDIGO É O DIFÍCIL
 
 ## Pedido
-"faça um [vídeo] sobre este conteúdo ... publique no portal e lives3 inema.dev" (o vídeo é feito por outro processo; aqui entram kit, guia, portal e Telegram).
+"faça um [vídeo] sobre este conteúdo ... publique no portal e lives3 arckhe.dev" (o vídeo é feito por outro processo; aqui entram kit, guia, portal e Telegram).
 
 ## Para quê
 Dar um primeiro exercício concreto ao argumento de que arquitetura é decidir e registrar. Em quatro degraus: registrar, proteger, manter vários times no mesmo rumo, defender a decisão.
